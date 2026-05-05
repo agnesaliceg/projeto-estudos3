@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    background-color: #c51111;
+    color: #fff;
+    /* padding: 10px 20px; */
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 3px;
+    width: 200px;
+    height: 50px;
+    text-transform: uppercase;
+}
+
+#logo {
+    height: 200px;
+}
+
+#mario {
+    height: 500px;
+}
+
+body {
+    display: flex;
+}
+
+.container {
+    width: 500px;
+}
+
+.frase {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c51111;
+    margin-bottom: 20px;
+
+}
+
+.paragrafo {
+    font-size: 15px;
+    color: #c51111;
+    margin-bottom: 20px;
+}
